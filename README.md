@@ -3,6 +3,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20929885.svg)](https://doi.org/10.5281/zenodo.20929885)
 
 **Author:** Adriano Pinto Claro da Fonseca  
+**ORCID:** [0009-0006-1176-7196](https://orcid.org/0009-0006-1176-7196)  
 **Email:** apcf@topfonseca.com  
 **Institutional email:** adriano.fonseca@tecnico.ulisboa.pt  
 **Affiliation:** Student at Instituto Superior Técnico, Universidade de Lisboa  
@@ -436,16 +437,17 @@ events without requiring the training file. It supports two modes:
 If you use this code, please cite it as:
 
 **APA:**
-Fonseca, A. (2026). *PQC-HEP-Binary_Classification* (Version 1.0.0) [Computer software]. https://github.com/APCF-git/PQC-HEP-Binary_Classification
+Fonseca, A. P. C. (2026). *PQC-HEP-Binary_Classification* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.20929885
 
 **BibTeX:**
 ```bibtex
 @software{fonseca2026pqchep,
-  author  = {Fonseca, Adriano},
+  author  = {Fonseca, Adriano P. C.},
   title   = {PQC-HEP-Binary\_Classification},
   year    = {2026},
   version = {1.0.0},
   url     = {https://github.com/APCF-git/PQC-HEP-Binary\_Classification},
+  doi     = {10.5281/zenodo.20929885},
   license = {MIT}
 }
 ```
