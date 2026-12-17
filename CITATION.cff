@@ -16,7 +16,7 @@ authors:
     affiliation: "Instituto Superior Técnico, Universidade de Lisboa"
     email: "apcf@topfonseca.com"
 version: "1.0.0"
-date-released: "2026-06-24"
+date-released: "2026-06-26"
 doi: "10.5281/zenodo.20929885"
 repository-code: "https://github.com/APCF-git/PQC-HEP-Binary_Classification"
 license: MIT
