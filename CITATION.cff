@@ -11,7 +11,8 @@ abstract: >
   four qubits with amplitude embedding of twelve kinematic features per event.
 authors:
   - family-names: "Fonseca"
-    given-names: "Adriano"
+    given-names: "Adriano P. C."
+    orcid: "https://orcid.org/0009-0006-1176-7196"
     affiliation: "Instituto Superior Técnico, Universidade de Lisboa"
     email: "apcf@topfonseca.com"
 version: "1.0.0"
